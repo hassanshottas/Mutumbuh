@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024"><g transform="translate(0 42)">
+  <g transform="translate(215 250) scale(0.9)" fill="#FCD116">
+    <ellipse cx="0" cy="0" rx="28" ry="21" transform="rotate(-22)"/>
+    <ellipse cx="88" cy="-14" rx="28" ry="21" transform="rotate(-22 88 -14)"/>
+    <rect x="20" y="-112" width="9" height="112" rx="3"/>
+    <rect x="108" y="-126" width="9" height="112" rx="3"/>
+    <path d="M20 -112 L117 -130 L117 -96 L20 -78 Z"/>
+  </g>
+  <g transform="translate(790 232) scale(0.95)" fill="#FFFFFF">
+    <ellipse cx="0" cy="0" rx="30" ry="22" transform="rotate(-22)"/>
+    <rect x="22" y="-118" width="9" height="116" rx="3"/>
+    <path d="M31 -118 C 62 -100 78 -78 70 -42 C 66 -62 52 -76 31 -82 Z"/>
+  </g>
+  <g transform="translate(130 560) scale(0.8)" fill="#009B63">
+    <ellipse cx="0" cy="0" rx="30" ry="22" transform="rotate(-22)"/>
+    <rect x="22" y="-118" width="9" height="116" rx="3"/>
+    <path d="M31 -118 C 62 -100 78 -78 70 -42 C 66 -62 52 -76 31 -82 Z"/>
+  </g>
+  <g transform="translate(858 600) scale(0.62)" fill="#CE1126">
+    <ellipse cx="0" cy="0" rx="28" ry="21" transform="rotate(-22)"/>
+    <ellipse cx="88" cy="-14" rx="28" ry="21" transform="rotate(-22 88 -14)"/>
+    <rect x="20" y="-112" width="9" height="112" rx="3"/>
+    <rect x="108" y="-126" width="9" height="112" rx="3"/>
+    <path d="M20 -112 L117 -130 L117 -96 L20 -78 Z"/>
+  </g><polygon points="512.0,124.0 522.9,153.0 553.8,154.4 529.6,173.7 537.9,203.6 512.0,186.5 486.1,203.6 494.4,173.7 470.2,154.4 501.1,153.0" fill="#FCD116"/><ellipse cx="272" cy="690" rx="46" ry="84" fill="#00603d"/><ellipse cx="272" cy="660.6" rx="15.64" ry="15.64" fill="#0E0E10" opacity=".85"/><ellipse cx="352" cy="675.5" rx="43" ry="78" fill="#800b18"/><ellipse cx="352" cy="648.2" rx="14.620000000000001" ry="14.620000000000001" fill="#0E0E10" opacity=".85"/><ellipse cx="432" cy="661" rx="40" ry="72" fill="#9c820e"/><ellipse cx="432" cy="635.8" rx="13.600000000000001" ry="13.600000000000001" fill="#0E0E10" opacity=".85"/><ellipse cx="512" cy="646.5" rx="37" ry="66" fill="#00603d"/><ellipse cx="512" cy="623.4" rx="12.58" ry="12.58" fill="#0E0E10" opacity=".85"/><ellipse cx="592" cy="632" rx="34" ry="60" fill="#800b18"/><ellipse cx="592" cy="611" rx="11.56" ry="11.56" fill="#0E0E10" opacity=".85"/><ellipse cx="672" cy="617.5" rx="31" ry="54" fill="#9c820e"/><ellipse cx="672" cy="598.6" rx="10.540000000000001" ry="10.540000000000001" fill="#0E0E10" opacity=".85"/><ellipse cx="752" cy="603" rx="28" ry="48" fill="#00603d"/><ellipse cx="752" cy="586.2" rx="9.520000000000001" ry="9.520000000000001" fill="#0E0E10" opacity=".85"/><rect x="240" y="300" width="64" height="300" rx="14" fill="#009B63"/><rect x="248" y="310" width="10" height="280" rx="5" fill="#fff" opacity=".22"/><rect x="320" y="308.5" width="64" height="283" rx="14" fill="#CE1126"/><rect x="328" y="318.5" width="10" height="263" rx="5" fill="#fff" opacity=".22"/><rect x="400" y="317" width="64" height="266" rx="14" fill="#FCD116"/><rect x="408" y="327" width="10" height="246" rx="5" fill="#fff" opacity=".22"/><rect x="480" y="325.5" width="64" height="249" rx="14" fill="#009B63"/><rect x="488" y="335.5" width="10" height="229" rx="5" fill="#fff" opacity=".22"/><rect x="560" y="334" width="64" height="232" rx="14" fill="#CE1126"/><rect x="568" y="344" width="10" height="212" rx="5" fill="#fff" opacity=".22"/><rect x="640" y="342.5" width="64" height="215" rx="14" fill="#FCD116"/><rect x="648" y="352.5" width="10" height="195" rx="5" fill="#fff" opacity=".22"/><rect x="720" y="351" width="64" height="198" rx="14" fill="#009B63"/><rect x="728" y="361" width="10" height="178" rx="5" fill="#fff" opacity=".22"/><rect x="196" y="338" width="22" height="224" rx="11" fill="#8A5A2B"/><rect x="806" y="338" width="22" height="224" rx="11" fill="#8A5A2B"/>
+       <rect x="205" y="362" width="614" height="20" rx="10" fill="#8A5A2B"/>
+       <rect x="205" y="518" width="614" height="20" rx="10" fill="#8A5A2B"/>
+       <rect x="205" y="362" width="614" height="6" rx="3" fill="#fff" opacity=".18"/>
+       <rect x="205" y="518" width="614" height="6" rx="3" fill="#fff" opacity=".18"/></g></svg>
